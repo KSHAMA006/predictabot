@@ -1,0 +1,6 @@
+{
+  "name": "KerasLSTM NextWord - Predictive Keyboard & Robot AI",
+  "description": "Real-time next word predictive mobile keyboard powered by an LSTM machine learning neural network built with the Keras API, featuring live word probability distribution and an interactive robot companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
